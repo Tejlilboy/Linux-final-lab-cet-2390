@@ -1,0 +1,6 @@
+# Course PDFs from the professor
+*.pdf
+# Windows download markers
+*:Zone.Identifier
+# Files the program writes when it runs
+cet2390_playground/
